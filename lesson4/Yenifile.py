@@ -1,4 +1,3 @@
-from example.ExampleFiles import telebeler
 
 # age = int(input("Yashinizi daxil edin :"))
 
